@@ -236,7 +236,7 @@ while not block.compute_hash().startswith(target):
 # On average this takes ~65,536 attempts for difficulty=4
 ```
 
-Mining is hard (CPU intensive) but **verification is instant** — anyone can check that `hash.startswith("0000")` in one step.
+Mining is hard (CPU-intensive), but **verification is instant** — anyone can check that `hash.startswith("0000")` in one step.
 
 ### RSA Signature
 
@@ -318,12 +318,5 @@ MINING_REWARD = 10.0     # Coins awarded to the miner per mined block
 
 ---
 
-## ⚠️ Disclaimer
+PyChain is an **educational project** demonstrating blockchain fundamentals. It is a single-node implementation. It does not include peer-to-peer networking, a distributed consensus protocol, or production-grade security hardening. Do not use it to store or transfer real assets.
 
-PyChain is an **educational project** demonstrating blockchain fundamentals. It is a single-node implementation — it does not include peer-to-peer networking, a distributed consensus protocol, or production-grade security hardening. Do not use it to store or transfer real assets.
-
----
-
-## 📄 License
-
-MIT License — free to use, modify, and distribute for learning purposes.
